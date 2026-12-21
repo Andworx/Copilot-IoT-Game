@@ -6,11 +6,11 @@
   "dependencies": {
     "react": "17.0.2",
     "react-dom": "19.3.1",
-    "@fluentui/react-components": "^9.74.9",
-    "@fluentui/react-icons": "2.0.344"
+    "@fluentui/react-components": "^9.75.3",
+    "@fluentui/react-icons": "2.0.348"
   },
   "devDependencies": {
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "@types/react": "^17.0.80",
     "@types/react-dom": "^19.3.0"
   }
